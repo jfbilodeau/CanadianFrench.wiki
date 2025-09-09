@@ -1,0 +1,3 @@
+- [Home](Home)
+- [Anglicisms to Avoid](Anglicisms-to-Avoid)
+- [Canadian vs European French](Canadian-French-vs-European-French)
